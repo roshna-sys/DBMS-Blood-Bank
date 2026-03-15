@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('images/bg2.jpeg'); /* Add your image file here */
+    background-size: cover;  /* Make sure the background covers the entire screen */
+    background-position: center center;  /* Center the background image */
+    background-attachment: fixed;  /* Keep the background image fixed when scrolling */
+    color: rgb(21, 19, 19); /* Optional: Adjust text color to contrast the background */
+}
+
+header {
+    background-color: rgba(18, 18, 18, 0.8); /* Semi-transparent red background */
+    color: black;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color:rgb(22, 21, 21);
+    text-decoration: none;
+}
+
+.alert-section {
+    background-color: rgba(11, 11, 11, 0.9); /* Semi-transparent yellow background */
+    padding: 20px;
+    text-align: center;
+}
+
+.intro {
+    text-align: center;
+    margin-top: 50px;
+}
+
+footer {
+    background-color: rgba(11, 11, 11, 0.8); /* Semi-transparent footer background */
+    color: black;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
